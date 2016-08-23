@@ -1,3 +1,33 @@
 ##### SDKについて
 * [日本語](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-unity/wiki/PolymorphicAds-Unity-SDK%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 * English（Coming soon）
+
+##### 組み込み方法
+* Pluginの追加
+* Unityプロジェクトの設定
+
+##### 共通仕様
+* 広告表示の基本
+
+##### iOSの設定
+* xcodeプロジェクトの設定
+
+##### Androidの設定
+* PlayerSettingsの設定
+
+##### 動画広告
+* 動画リワード広告
+ * メディエーション
+
+##### 静止画広告
+* バナー広告
+* インタースティシャル広告
+* スライドイン広告
+* ポップアップ広告
+* ツインパネル広告
+* ダブルサイズバナー広告
+
+##### その他
+* [お問い合わせ](https://www.polymorphicads.jp/contact.html)
+* [プライバシポリシー](http://www.fullspeed.co.jp/privacy/)
+* [オプトアウトページ](https://www.polymorphicads.jp/privacy.html)
