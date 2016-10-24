@@ -11,7 +11,7 @@
 
 ##### 動画広告
 * [動画リワード広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-unity/wiki/%E5%8B%95%E7%94%BB%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89%E5%BA%83%E5%91%8A)
-* 拡大可能動画広告
+* [拡大可能動画広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-unity/wiki/%E6%8B%A1%E5%A4%A7%E5%8F%AF%E8%83%BD%E5%8B%95%E7%94%BB%E5%BA%83%E5%91%8A)
 
 
 ##### 静止画広告
