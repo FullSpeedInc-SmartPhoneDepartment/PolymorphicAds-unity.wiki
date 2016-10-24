@@ -11,3 +11,11 @@
 #### UnityプロジェクトにSDKを追加する
 * Unity のメニューより GameObject を選択 > Create Empty
 * Pluginsフォルダ内のFSAdNetworkスクリプトをGameObjectにセットする
+
+---
+
+#### xcodeでの設定方法
+
+xcodeプロジェクトをビルドで出力した後に、下記のリンクを参考に設定してください。
+
+* [こちら](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF%E5%88%A9%E7%94%A8%E6%99%82%E3%81%AE%E5%85%B1%E9%80%9A%E8%A8%AD%E5%AE%9A)
