@@ -6,7 +6,7 @@
 * [Pluginの追加](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-unity/wiki/Plugin%E3%81%AE%E8%BF%BD%E5%8A%A0)
 
 ##### 共通仕様
-* テストモード設定
+* [テストモード設定](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-unity/wiki/%E3%83%86%E3%82%B9%E3%83%88%E3%83%A2%E3%83%BC%E3%83%89%E8%A8%AD%E5%AE%9A)
 * ログ出力モード設定
 
 ##### 動画広告
