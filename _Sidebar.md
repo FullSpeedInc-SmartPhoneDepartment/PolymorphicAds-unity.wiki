@@ -3,17 +3,11 @@
 * English（Coming soon）
 
 ##### 組み込み方法
-* Pluginの追加
-* Unityプロジェクトの設定
+* [Pluginの追加](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-unity/wiki/Plugin%E3%81%AE%E8%BF%BD%E5%8A%A0)
 
 ##### 共通仕様
-* 広告表示の基本
-
-##### iOSの設定
-* xcodeプロジェクトの設定
-
-##### Androidの設定
-* PlayerSettingsの設定
+* テストモード設定
+* ログ出力モード設定
 
 ##### 動画広告
 * 動画リワード広告
