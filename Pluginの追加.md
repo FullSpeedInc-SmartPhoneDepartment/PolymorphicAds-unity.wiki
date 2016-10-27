@@ -30,3 +30,5 @@ xcodeプロジェクトをビルドで出力した後に、下記のリンクを
 ```java
 Could not create texture from Assets/Plugins/iOS/FSAdNetwork-Resources.bundle/offline_twinpanel@2x.png: File could not be read
 ```
+
+Unity コンソールに表示されます。SDKをインポート時のみ発生し、安全に消去できます（「Clear」ボタンはUnity コンソール左上にあります）。インポート処理中に一時的に発生するだけで、このエラーがビルドまたはパブリッシュに影響を及ぼすことはありません！
