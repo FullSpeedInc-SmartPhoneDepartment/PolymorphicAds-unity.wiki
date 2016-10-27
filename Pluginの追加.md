@@ -14,6 +14,7 @@ Unityを開き、プロジェクトが表示された状態で、ダウンロー
 #### UnityプロジェクトにSDKを追加する
 * Unity のメニューより GameObject を選択 > Create Empty
 * Pluginsフォルダ内のFSAdNetworkスクリプトをGameObjectにセットする
+* GameObjectの名前を`FSAdNetwork`に変更する
 
 ---
 
