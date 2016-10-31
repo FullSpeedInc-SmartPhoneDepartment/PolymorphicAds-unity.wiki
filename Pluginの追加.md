@@ -2,7 +2,7 @@
 
 ##### 以下のファイルをダウンロードします
 
-* PolymorphicAdsUnitySDK.unitypackage(https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-unity)
+* [PolymorphicAdsUnitySDK.unitypackage](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-unity)
 
 
 #### SDKをインストールする
